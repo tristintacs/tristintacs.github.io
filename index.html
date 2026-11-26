@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="About Roux Backup and how it uses Google Drive.">
+  <title>Roux Backup</title>
+  <style>
+    :root { color-scheme: light; font-family: system-ui, sans-serif; color: #202a31; background: #f6f8f7; }
+    body { margin: 0; }
+    main { box-sizing: border-box; width: min(100%, 48rem); margin: 0 auto; padding: clamp(1.5rem, 8vw, 5rem) 1.5rem; }
+    h1 { font-size: clamp(2.4rem, 7vw, 4rem); margin: 0 0 .75rem; line-height: 1.1; }
+    h2 { font-size: 1.55rem; margin: 0 0 1rem; }
+    p { font-size: 1.0625rem; line-height: 1.65; margin: 0 0 1rem; }
+    a { color: #20534a; text-underline-offset: .2em; }
+    a:focus-visible { outline: 2px solid #20534a; outline-offset: 4px; }
+    section { border-top: 1px solid #c0ccc6; padding-top: 1.75rem; margin-top: 2.25rem; }
+    .summary { max-width: 34rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Roux Backup</h1>
+      <p class="summary">A personal tool that saves recovery snapshots to the owner's Google Drive backup folder and checks that they can be downloaded intact.</p>
+      <a href="#privacy">Privacy policy</a>
+    </header>
+    <section id="privacy" aria-labelledby="privacy-title">
+      <h2 id="privacy-title">Privacy policy</h2>
+      <p>Roux Backup is for one owner. It uses the owner's Google Drive authorization to locate the backup folder, upload and download snapshots for verification, and remove old snapshots from that folder under the owner's retention settings.</p>
+      <p>Backup files stay in the owner's Google Drive. The app does not sell, share, or use their contents for advertising. There are no other users.</p>
+      <p>The owner can delete backups from Google Drive and revoke the app's access in their Google Account. This public information page has no forms, sign-in, or tracking scripts.</p>
+    </section>
+  </main>
+</body>
+</html>
